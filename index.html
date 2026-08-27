@@ -109,15 +109,19 @@
               <ul class="project-tags"><li>Hybrid A*</li><li>CPTDWA</li><li>Consensus</li><li>ROS / Gazebo</li><li>RTK</li><li>Ackermann</li></ul>
             </div>
 
-            <div class="project-figure formation-animation" role="img" aria-label="多无人车编队与障碍物避障两帧循环演示">
-              <div class="media-header"><span>FORMATION / TWO-FRAME DEMO</span><span>AUTO PLAY</span></div>
-              <div class="animation-stage">
-                <img class="animation-frame frame-clear" src="assets/formation-clear.png" alt="六车矩形编队状态" />
-                <img class="animation-frame frame-obstacles" src="assets/formation-obstacles.png" alt="六车编队面对两个圆形障碍物" />
-                <div class="frame-label label-clear">01 / FORMATION TRACKING</div>
-                <div class="frame-label label-obstacles">02 / OBSTACLE AVOIDANCE</div>
+            <div class="project-figure formation-animation" role="group" aria-label="多无人车编队规划与协同避障视频演示">
+              <div class="media-header"><span>FORMATION / FIELD DEMO</span><span>VIDEO</span></div>
+              <div class="formation-video-grid">
+                <figure class="formation-video-card">
+                  <video class="formation-video" src="assets/formation-planning.mp4" autoplay controls muted loop playsinline preload="auto"></video>
+                  <figcaption><span>01 / FORMATION TRACKING</span>编队保持与路径跟踪</figcaption>
+                </figure>
+                <figure class="formation-video-card">
+                  <video class="formation-video" src="assets/formation-avoidance.mp4" autoplay controls muted loop playsinline preload="auto"></video>
+                  <figcaption><span>02 / OBSTACLE AVOIDANCE</span>协同避障与队形切换</figcaption>
+                </figure>
               </div>
-              <div class="animation-footer"><span>编队保持</span><i></i><span>障碍物出现</span><i></i><span>协同避障</span></div>
+              <div class="animation-footer"><span>编队保持</span><i></i><span>协同避障</span></div>
             </div>
           </article>
 
