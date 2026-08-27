@@ -3,8 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="张洪川的机器人运动规划与控制工程作品集" />
+    <meta name="description" content="张洪川的机器人运动规划、控制与实机部署作品集" />
     <title>张洪川 | Robotics Engineer</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
@@ -15,28 +16,30 @@
         <nav id="site-nav" class="site-nav" aria-label="主导航">
           <a href="#projects">项目</a>
           <a href="#stack">技术栈</a>
+          <a href="#research">科研成果</a>
           <a href="#about">关于我</a>
           <a href="mailto:2296417380@qq.com">联系</a>
         </nav>
       </header>
 
       <main id="top">
-        <section class="intro layout-grid">
+        <section class="intro">
           <div class="intro-copy">
-            <div class="availability"><span></span> 可考虑机器人规划 / 控制 / 自动驾驶相关岗位</div>
+            <div class="availability"><span></span> 求职方向：机器人运动控制</div>
             <p class="location">重庆 · 中国</p>
             <h1>张洪川</h1>
             <h2>机器人运动规划与控制算法工程师</h2>
-            <p class="intro-summary">我研究移动机器人在复杂环境中的运动规划、轨迹优化和多车协同。关注算法如何从仿真走向真实设备，并在传感器、定位和计算资源受限的情况下稳定运行。</p>
+            <p class="intro-summary">聚焦移动机器人运动规划与控制、多机器人协同、接触建模及 NMPC 轨迹优化。关注算法从数学建模、仿真验证到真实机器人部署的完整闭环。</p>
             <div class="intro-links">
               <a href="#projects">查看项目 <span>↓</span></a>
               <a href="mailto:2296417380@qq.com">发送邮件 <span>↗</span></a>
             </div>
           </div>
-          <div class="intro-visual" aria-label="移动机器人路径规划效果图占位">
+
+          <div class="intro-visual" role="img" aria-label="移动机器人路径规划与接触控制示意图">
             <div class="visual-grid"></div>
-            <div class="visual-status"><span>STATE / NOMINAL</span><span>PLANNING LOOP 20 Hz</span></div>
-            <svg class="intro-map" viewBox="0 0 500 390" role="img" aria-label="机器人绕过障碍物抵达目标">
+            <div class="visual-status"><span>STATE / NOMINAL</span><span>PLANNING + CONTROL</span></div>
+            <svg class="intro-map" viewBox="0 0 500 390" aria-hidden="true">
               <path class="map-route" d="M48 324 C101 300 111 241 172 258 S235 162 288 194 S361 98 444 52" />
               <circle class="map-start" cx="48" cy="324" r="8" />
               <circle class="map-goal" cx="444" cy="52" r="10" />
@@ -46,62 +49,126 @@
               <text class="map-label" x="405" y="28">GOAL</text>
               <text class="map-label map-label-start" x="21" y="358">START</text>
             </svg>
-            <div class="visual-note note-a"><small>GLOBAL PATH</small><strong>HYBRID A*</strong></div>
-            <div class="visual-note note-b"><small>LOCAL MOTION</small><strong>NMPC / DWA</strong></div>
-            <div class="visual-caption">首页效果图占位 · 后续替换为你的机器人 / 轨迹可视化</div>
+            <div class="visual-note note-a"><small>GLOBAL PLANNING</small><strong>HYBRID A* / BÉZIER</strong></div>
+            <div class="visual-note note-b"><small>LOCAL CONTROL</small><strong>DWA / ADAPTIVE NMPC</strong></div>
+            <div class="visual-caption">ROBOTICS · MOTION PLANNING · CONTROL</div>
           </div>
         </section>
 
         <section id="stack" class="stack-section">
           <div class="section-label">Technical Stack</div>
           <div class="stack-list">
-            <div><strong>Languages</strong><span>Python · C++ · Linux · Git · Docker</span></div>
-            <div><strong>Motion Planning</strong><span>Hybrid A* · RRT · Lattice Planner · DWA</span></div>
-            <div><strong>Optimization</strong><span>MPC · NMPC · IPOPT · ACADOS · SDF</span></div>
-            <div><strong>Simulation</strong><span>Gazebo · PyBullet · Isaac Sim</span></div>
+            <div><strong>Languages</strong><span>Python · C++ · MATLAB · Linux</span></div>
+            <div><strong>Planning & Control</strong><span>Hybrid A* · RRT · DWA · MPC / NMPC · LQR · PID</span></div>
+            <div><strong>Modeling & Optimization</strong><span>SDF · Contact Modeling · Newton-Euler · IPOPT · ACADOS</span></div>
+            <div><strong>Simulation & Engineering</strong><span>ROS · Gazebo · PyBullet · Isaac Lab · Git · Docker</span></div>
           </div>
         </section>
 
         <section id="projects" class="projects-section">
-          <div class="section-heading"><div class="section-label">Selected Projects</div><h2>工程项目</h2><p>目前先按你的简历整理项目内容。右侧图框是效果图位置，后续可直接替换成实车照片、视频封面、仿真截图或轨迹图。</p></div>
+          <div class="section-heading">
+            <div class="section-label">Selected Projects</div>
+            <h2>工程项目</h2>
+            <p>围绕接触推送、多车协同和人形机器人集群，展示算法建模、仿真评估与实机部署结果。</p>
+          </div>
 
           <article class="project-row">
             <div class="project-info">
-              <div class="project-code">01 / FIELD TEST</div>
-              <div class="project-date">2025.06 - 2025.08 · 重庆长安工业（集团）</div>
-              <h3>八车无人集群编队规划与动态避障</h3>
-              <p>在全局静态地图下设计基于混合 A* 的无人车编队全局路径规划算法，根据领航者位置投影计算队形目标位置，并采用分布式动态窗口法完成局部轨迹规划。</p>
-              <p>在八辆松灵无人车上完成 RTK 实车验证，支持一字、三角等队形变换、队形保持和动态避障。</p>
-              <ul class="project-tags"><li>Hybrid A*</li><li>Formation Control</li><li>DWA</li><li>Gazebo</li><li>RTK</li></ul>
+              <div class="project-code">01 / RESEARCH & HARDWARE</div>
+              <div class="project-date">2025.06 - 2026.08 · 算法开发</div>
+              <h3>复杂场景下移动机器人推送物体运动规划研究</h3>
+              <p>面向狭窄区域中矩形物体宽边难以通过的问题，建立机器人-物体接触关系与物体位姿约束模型，提出 Bézier 曲线与几何耦合的物体空间轨迹联合优化方法。</p>
+              <p>基于牛顿-欧拉方程和连续可微 SDF 构建隐式动力学接触模型，设计异构物体实时自适应 NMPC，并在 PyBullet 与真实机器人场景完成闭环验证。</p>
+              <div class="project-metrics">
+                <span><strong>PyBullet + 实机</strong><small>闭环验证</small></span>
+                <span><strong>Adaptive NMPC</strong><small>实时控制</small></span>
+                <span><strong>IEEE TIE</strong><small>论文在审</small></span>
+              </div>
+              <ul class="project-tags"><li>Bézier</li><li>SDF</li><li>Contact Modeling</li><li>NMPC</li><li>ACADOS</li><li>PyBullet</li></ul>
             </div>
-            <div class="project-media formation-media" role="img" aria-label="八车编队项目效果图占位">
-              <div class="media-header"><span>PROJECT EFFECT IMAGE</span><span>PLACEHOLDER</span></div>
-              <div class="formation-canvas"><span class="formation-line line-a"></span><span class="formation-line line-b"></span><span class="formation-line line-c"></span><span class="formation-vehicle fv-1">01</span><span class="formation-vehicle fv-2">02</span><span class="formation-vehicle fv-3">03</span><span class="formation-vehicle fv-4">04</span><span class="formation-vehicle fv-5">05</span><span class="formation-vehicle fv-6">06</span><span class="formation-vehicle fv-7">07</span><span class="formation-vehicle fv-8">08</span><span class="formation-caption">效果图位置：八车实车编队 / 轨迹对比</span></div>
-            </div>
+
+            <figure class="project-figure project-photo">
+              <div class="media-header"><span>HARDWARE / DISTURBANCE RECOVERY</span><span>REAL ROBOT</span></div>
+              <img src="assets/project-pushing.webp" alt="移动机器人推送物体的实机扰动恢复实验" />
+              <figcaption><span>01A / HARDWARE</span>受限空间推送与外部扰动恢复实验</figcaption>
+            </figure>
           </article>
 
           <article class="project-row project-row-reverse">
             <div class="project-info">
-              <div class="project-code">02 / RESEARCH PROJECT</div>
-              <div class="project-date">2024.06 - 至今 · 算法开发</div>
-              <h3>复杂场景下移动机器人推送物体运动规划</h3>
-              <p>针对狭窄地区矩形物体宽边难以通过的问题，提出基于 Bézier 曲线与几何耦合的物体空间轨迹联合优化方法。</p>
-              <p>结合 Newton - Euler 方程和连续可微符号距离场，设计异构物体实时非线性模型预测控制方法，并在 PyBullet 与实车场景完成闭环验证。</p>
-              <ul class="project-tags"><li>Bézier</li><li>Newton - Euler</li><li>SDF</li><li>NMPC</li><li>PyBullet</li></ul>
+              <div class="project-code">02 / FIELD TEST</div>
+              <div class="project-date">2025.06 - 2025.10 · 重庆长安工业智能开发部</div>
+              <h3>多无人车分布式编队规划与协同避障</h3>
+              <p>面向阿克曼车辆非完整约束，设计基于 Hybrid A* 的领航车全局路径规划算法，结合路径投影与旋转队形几何约束，在线生成跟随车时变目标位姿。</p>
+              <p>设计一致性协议引导的改进动态窗口算法 CPTDWA，并在 Gazebo 和 8 台松灵无人车上完成队形保持、切换与避障验证。</p>
+              <div class="project-metrics">
+                <span><strong>8 台</strong><small>松灵无人车</small></span>
+                <span><strong>≤ 20%</strong><small>车间距相对误差</small></span>
+                <span><strong>≥ 95%</strong><small>避障成功率</small></span>
+              </div>
+              <ul class="project-tags"><li>Hybrid A*</li><li>CPTDWA</li><li>Consensus</li><li>ROS / Gazebo</li><li>RTK</li><li>Ackermann</li></ul>
             </div>
-            <div class="project-media push-media" role="img" aria-label="推送物体项目效果图占位">
-              <div class="media-header"><span>PROJECT EFFECT IMAGE</span><span>PLACEHOLDER</span></div>
-              <div class="push-canvas"><div class="push-wall pw-a"></div><div class="push-wall pw-b"></div><div class="push-sdf"></div><div class="push-box">OBJECT</div><div class="push-robot">+</div><svg viewBox="0 0 420 230" aria-hidden="true"><path d="M35 183 C77 173 102 116 147 130 S220 159 258 101 S321 63 385 42" /></svg><span class="push-caption">效果图位置：推送轨迹 / 窄通道场景</span></div>
+
+            <div class="project-figure formation-animation" role="img" aria-label="多无人车编队与障碍物避障两帧循环演示">
+              <div class="media-header"><span>FORMATION / TWO-FRAME DEMO</span><span>AUTO PLAY</span></div>
+              <div class="animation-stage">
+                <img class="animation-frame frame-clear" src="assets/formation-clear.png" alt="六车矩形编队状态" />
+                <img class="animation-frame frame-obstacles" src="assets/formation-obstacles.png" alt="六车编队面对两个圆形障碍物" />
+                <div class="frame-label label-clear">01 / FORMATION TRACKING</div>
+                <div class="frame-label label-obstacles">02 / OBSTACLE AVOIDANCE</div>
+              </div>
+              <div class="animation-footer"><span>编队保持</span><i></i><span>障碍物出现</span><i></i><span>协同避障</span></div>
             </div>
           </article>
+
+          <article class="project-row">
+            <div class="project-info">
+              <div class="project-code">03 / DEPLOYMENT</div>
+              <div class="project-date">2025.09 - 2026.02 · 实机部署</div>
+              <h3>人形机器人集群全身运控与实机部署</h3>
+              <p>基于光学动捕与 GVHMR 获取人体动作，使用 Blender-GMR 完成 Unitree G1 动作重定向、动作清洗与仿真验证。</p>
+              <p>针对 locomotion 与非周期舞蹈切换、站立恢复和仿真到实机偏差，参与参数调试、策略切换验证与过渡动作优化，支撑 8 台机器人集群舞台交付。</p>
+              <div class="project-metrics">
+                <span><strong>8 台</strong><small>Unitree G1</small></span>
+                <span><strong>2 台</strong><small>换头变脸机器人</small></span>
+                <span><strong>舞台交付</strong><small>重庆市团拜会</small></span>
+              </div>
+              <ul class="project-tags"><li>Optical MoCap</li><li>GVHMR</li><li>Blender-GMR</li><li>BeyondMimic</li><li>Unitree G1</li><li>Retargeting</li></ul>
+            </div>
+
+            <figure class="project-figure humanoid-placeholder">
+              <img src="assets/project-humanoid.svg" alt="人形机器人动作重定向到八台 Unitree G1 舞台部署的示意图" loading="lazy" />
+              <figcaption><span>03A / PLACEHOLDER</span>动作捕捉 → 重定向 → 仿真 → 集群实机部署</figcaption>
+            </figure>
+          </article>
+        </section>
+
+        <section id="research" class="research-section">
+          <div class="section-label">Research Output</div>
+          <div class="research-card">
+            <div>
+              <span class="research-status">UNDER REVIEW · 2026</span>
+              <h2>Contact-Aware Planar Object Pushing With Adaptive NMPC</h2>
+              <p>Dengyu Xiao, <strong>Hongchuan Zhang</strong>, et al. · IEEE Transactions on Industrial Electronics</p>
+            </div>
+            <div class="research-role"><strong>2nd</strong><span>AUTHOR</span></div>
+          </div>
         </section>
 
         <section id="about" class="about-section">
           <div class="section-label">About</div>
-          <div class="about-content"><h2>研究、建模、实现，最后回到真实机器人。</h2><p>目前就读于重庆大学机械工程（智能无人方向）硕士，研究移动机器人与可移动障碍物的接触运动规划。本科毕业于广西大学机械电子工程专业。</p><p>我习惯从业务需求抽象数学模型，再用仿真、性能分析和实车测试逐步验证算法。在工程项目中重点关注系统接口、实时性和异常场景。</p><div class="about-facts"><span>重庆大学 / 985</span><span>广西大学 / 211</span><span>两次学业奖学金</span><span>国家励志奖学金</span></div></div>
+          <div class="about-content">
+            <h2>从接触建模和轨迹优化出发，把控制算法部署到真实机器人。</h2>
+            <p>重庆大学机械工程智能无人方向硕士（保研），研究移动机器人集群与可移动障碍物的接触运动规划；本科毕业于广西大学机械电子工程专业。</p>
+            <p>具备阿克曼无人车全局与局部规划、多车分布式编队、移动机器人接触推送控制以及人形机器人集群部署经验，持续关注具身智能与机器人运动控制。</p>
+            <div class="about-facts"><span>重庆大学 / 985</span><span>广西大学 / 211</span><span>保研</span><span>学业奖学金 A / B 等</span><span>国家励志奖学金 × 2</span><span>CET-6</span></div>
+          </div>
         </section>
 
-        <section class="contact-section"><div><div class="section-label">Contact</div><h2>期待一起做出<br /><em>能真正运行的系统。</em></h2></div><a class="contact-button" href="mailto:2296417380@qq.com">2296417380@qq.com <span>↗</span></a></section>
+        <section class="contact-section">
+          <div><div class="section-label">Contact</div><h2>期待一起做出<br /><em>能真正运行的机器人系统。</em></h2></div>
+          <a class="contact-button" href="mailto:2296417380@qq.com">2296417380@qq.com <span>↗</span></a>
+        </section>
       </main>
 
       <footer class="footer"><span>© 2026 张洪川</span><span>Robotics · Motion Planning · Control</span><a href="#top">返回顶部 ↑</a></footer>
