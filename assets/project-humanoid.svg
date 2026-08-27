@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">人形机器人集群动作重定向与舞台部署示意图</title>
+  <desc id="desc">从动作捕捉、动作重定向、仿真验证到八台 Unitree G1 舞台部署的流程示意</desc>
+  <defs>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#8bb4ff" stroke-opacity=".08"/>
+    </pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#151d2b"/>
+      <stop offset="1" stop-color="#0b0f17"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#4f8ef7" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#4f8ef7" stop-opacity=".02"/>
+    </linearGradient>
+    <radialGradient id="blueLight">
+      <stop stop-color="#8bb4ff" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#8bb4ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orangeLight">
+      <stop stop-color="#f59a73" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#f59a73" stop-opacity="0"/>
+    </radialGradient>
+    <g id="robot">
+      <circle cx="0" cy="-37" r="10" fill="#8bb4ff"/>
+      <rect x="-13" y="-24" width="26" height="38" rx="6" fill="#dbe7ff"/>
+      <path d="M-12-15L-27 6M12-15L27 6M-7 14L-12 40M7 14L12 40" fill="none" stroke="#8fa3bf" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="0" cy="-37" r="17" fill="none" stroke="#8bb4ff" stroke-opacity=".22"/>
+    </g>
+    <g id="robotSpecial">
+      <circle cx="0" cy="-37" r="10" fill="#f59a73"/>
+      <rect x="-13" y="-24" width="26" height="38" rx="6" fill="#dbe7ff"/>
+      <path d="M-12-15L-27 6M12-15L27 6M-7 14L-12 40M7 14L12 40" fill="none" stroke="#8fa3bf" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="0" cy="-37" r="17" fill="none" stroke="#f59a73" stroke-opacity=".28"/>
+    </g>
+  </defs>
+
+  <rect width="1200" height="675" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="675" rx="22" fill="url(#grid)"/>
+  <path d="M0 102H1200" stroke="#263245"/>
+  <text x="44" y="48" fill="#8bb4ff" font-family="Consolas,monospace" font-size="16" letter-spacing="2">03 / HUMANOID DEPLOYMENT</text>
+  <text x="44" y="77" fill="#e5e7eb" font-family="Arial,Microsoft YaHei,sans-serif" font-size="25" font-weight="700">MOTION RETARGETING → REAL-WORLD STAGE</text>
+  <text x="1150" y="49" fill="#7c8795" font-family="Consolas,monospace" font-size="13" text-anchor="end">PLACEHOLDER VISUAL</text>
+
+  <g font-family="Consolas,monospace" font-size="14" text-anchor="middle">
+    <g transform="translate(160 156)"><rect x="-100" y="-27" width="200" height="54" rx="8" fill="#111827" stroke="#263245"/><circle cx="-72" cy="0" r="7" fill="#f59a73"/><text y="5" fill="#e5e7eb">OPTICAL MOCAP</text></g>
+    <path d="M270 156H338" stroke="#4f8ef7" stroke-width="2" stroke-dasharray="6 7"/><path d="M338 156l-11-7v14z" fill="#4f8ef7"/>
+    <g transform="translate(450 156)"><rect x="-100" y="-27" width="200" height="54" rx="8" fill="#111827" stroke="#263245"/><circle cx="-72" cy="0" r="7" fill="#4f8ef7"/><text y="5" fill="#e5e7eb">GVHMR / GMR</text></g>
+    <path d="M560 156H628" stroke="#4f8ef7" stroke-width="2" stroke-dasharray="6 7"/><path d="M628 156l-11-7v14z" fill="#4f8ef7"/>
+    <g transform="translate(740 156)"><rect x="-100" y="-27" width="200" height="54" rx="8" fill="#111827" stroke="#263245"/><circle cx="-72" cy="0" r="7" fill="#4f8ef7"/><text y="5" fill="#e5e7eb">SIMULATION</text></g>
+    <path d="M850 156H918" stroke="#4f8ef7" stroke-width="2" stroke-dasharray="6 7"/><path d="M918 156l-11-7v14z" fill="#4f8ef7"/>
+    <g transform="translate(1030 156)"><rect x="-100" y="-27" width="200" height="54" rx="8" fill="#111827" stroke="#263245"/><circle cx="-72" cy="0" r="7" fill="#f59a73"/><text y="5" fill="#e5e7eb">UNITREE G1 × 8</text></g>
+  </g>
+
+  <ellipse cx="350" cy="440" rx="330" ry="285" fill="url(#blueLight)"/>
+  <ellipse cx="875" cy="440" rx="330" ry="285" fill="url(#orangeLight)"/>
+  <path d="M145 590L310 290H890L1055 590Z" fill="url(#floor)" stroke="#263245"/>
+  <path d="M242 508H958M286 430H914M330 352H870" stroke="#8bb4ff" stroke-opacity=".12"/>
+  <path d="M400 290L355 590M520 290L500 590M680 290L700 590M800 290L845 590" stroke="#8bb4ff" stroke-opacity=".1"/>
+
+  <g>
+    <g transform="translate(270 492) scale(.83)"><use href="#robot"/></g>
+    <g transform="translate(365 405) scale(.92)"><use href="#robot"/></g>
+    <g transform="translate(466 500)"><use href="#robot"/></g>
+    <g transform="translate(565 372) scale(1.1)"><use href="#robotSpecial"/></g>
+    <g transform="translate(655 478) scale(1.1)"><use href="#robotSpecial"/></g>
+    <g transform="translate(752 392)"><use href="#robot"/></g>
+    <g transform="translate(847 494) scale(.92)"><use href="#robot"/></g>
+    <g transform="translate(935 420) scale(.83)"><use href="#robot"/></g>
+  </g>
+
+  <g font-family="Consolas,monospace" font-size="13">
+    <text x="44" y="635" fill="#7c8795">8 ROBOTS · 2 SPECIAL-HEAD UNITS · STAGE PERFORMANCE DELIVERY</text>
+    <text x="1150" y="635" fill="#8bb4ff" text-anchor="end">REPLACE WITH REAL IMAGE LATER ↗</text>
+  </g>
+</svg>
