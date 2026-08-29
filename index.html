@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="张洪川的机器人运动规划、控制与实机部署作品集" />
-    <title>张洪川 | Robotics Engineer</title>
+    <meta name="description" content="张洪川的机器人运动规划、控制与实机部署作品集｜重庆大学机械工程硕士，2027 届求职中" />
+    <title>张洪川 | 机器人算法方向求职作品集</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="styles.css?v=d69b197" />
+    <link rel="stylesheet" href="styles.css?v=20260829b" />
   </head>
   <body>
     <div class="site-shell">
@@ -25,33 +25,37 @@
       <main id="top">
         <section class="intro">
           <div class="intro-copy">
-            <div class="availability"><span></span> 求职方向：机器人运动控制</div>
-            <p class="location">重庆 · 中国</p>
+            <div class="availability"><span></span> 2027 届硕士 · 正在求职</div>
+            <p class="location">重庆大学 · 机械工程（智能无人方向）</p>
             <h1>张洪川</h1>
-            <h2>机器人运动规划与控制算法工程师</h2>
-            <p class="intro-summary">聚焦移动机器人运动规划与控制、多机器人协同、接触建模及 NMPC 轨迹优化。关注算法从数学建模、仿真验证到真实机器人部署的完整闭环。</p>
+            <h2>让运动规划与控制算法<br />走进真实机器人</h2>
+            <p class="intro-summary">聚焦机器人运动控制方向，围绕移动机器人接触交互、多车分布式协同与人形机器人集群部署，积累从数学建模、轨迹规划、控制开发到实机验证的完整项目经验。</p>
+            <div class="intro-facts" aria-label="个人概览">
+              <span><small>求职方向</small>机器人运动控制</span>
+              <span><small>项目路径</small>建模 → 仿真 → 实机</span>
+              <span><small>语言能力</small>CET-6</span>
+            </div>
             <div class="intro-links">
               <a href="#projects">查看项目 <span>↓</span></a>
               <a href="mailto:2296417380@qq.com">发送邮件 <span>↗</span></a>
             </div>
           </div>
 
-          <div class="intro-visual" role="img" aria-label="移动机器人路径规划与接触控制示意图">
-            <div class="visual-grid"></div>
-            <div class="visual-status"><span>STATE / NOMINAL</span><span>PLANNING + CONTROL</span></div>
-            <svg class="intro-map" viewBox="0 0 500 390" aria-hidden="true">
-              <path class="map-route" d="M48 324 C101 300 111 241 172 258 S235 162 288 194 S361 98 444 52" />
-              <circle class="map-start" cx="48" cy="324" r="8" />
-              <circle class="map-goal" cx="444" cy="52" r="10" />
-              <circle class="map-goal-ring" cx="444" cy="52" r="26" />
-              <g class="map-obstacles"><rect x="110" y="120" width="66" height="38" rx="4" /><rect x="269" y="267" width="74" height="39" rx="4" /><rect x="345" y="129" width="61" height="32" rx="4" /></g>
-              <g class="map-robot"><circle cx="172" cy="258" r="17" /><path d="M172 247v22M161 258h22" /></g>
-              <text class="map-label" x="405" y="28">GOAL</text>
-              <text class="map-label map-label-start" x="21" y="358">START</text>
-            </svg>
-            <div class="visual-note note-a"><small>GLOBAL PLANNING</small><strong>HYBRID A* / BÉZIER</strong></div>
-            <div class="visual-note note-b"><small>LOCAL CONTROL</small><strong>DWA / ADAPTIVE NMPC</strong></div>
-            <div class="visual-caption">ROBOTICS · MOTION PLANNING · CONTROL</div>
+          <div class="intro-visual" role="group" aria-label="三个机器人项目的真实实验画面">
+            <div class="visual-status"><span>SELECTED WORK / 2025—2026</span><span>SIMULATION + HARDWARE</span></div>
+            <figure class="hero-shot hero-shot-main">
+              <img src="assets/project-pushing-overview.png" alt="移动机器人与物体交互规划控制实验" />
+              <figcaption><span>01</span>接触交互规控</figcaption>
+            </figure>
+            <figure class="hero-shot">
+              <img src="assets/project-formation-field.png" alt="多无人车编队与协同避障实车实验" />
+              <figcaption><span>02</span>多车协同</figcaption>
+            </figure>
+            <figure class="hero-shot">
+              <img src="assets/project-humanoid-deployment.png" alt="人形机器人动作重定向与集群实机部署" />
+              <figcaption><span>03</span>人形集群部署</figcaption>
+            </figure>
+            <div class="visual-caption">PLANNING · CONTROL · OPTIMIZATION · DEPLOYMENT</div>
           </div>
         </section>
 
@@ -87,10 +91,10 @@
               <ul class="project-tags"><li>Bézier</li><li>SDF</li><li>Contact Modeling</li><li>NMPC</li><li>ACADOS</li><li>PyBullet</li></ul>
             </div>
 
-            <figure class="project-figure project-photo">
-              <div class="media-header"><span>HARDWARE / DISTURBANCE RECOVERY</span><span>REAL ROBOT</span></div>
-              <img src="assets/project-pushing.webp" alt="移动机器人推送物体的实机扰动恢复实验" />
-              <figcaption><span>01A / HARDWARE</span>受限空间推送与外部扰动恢复实验</figcaption>
+            <figure class="project-figure project-photo project-overview-photo">
+              <div class="media-header"><span>PLANNING + CONTROL / EXPERIMENT</span><span>REAL ROBOT</span></div>
+              <img src="assets/project-pushing-overview.png" alt="移动机器人与物体接触交互规划控制的完整实验场景" />
+              <figcaption><span>01A / OVERVIEW</span>狭窄环境中的机器人—物体接触交互规划与闭环控制</figcaption>
             </figure>
           </article>
 
@@ -109,16 +113,20 @@
               <ul class="project-tags"><li>Hybrid A*</li><li>CPTDWA</li><li>Consensus</li><li>ROS / Gazebo</li><li>RTK</li><li>Ackermann</li></ul>
             </div>
 
-            <div class="project-figure formation-animation" role="group" aria-label="多无人车编队规划与协同避障视频演示">
-              <div class="media-header"><span>FORMATION / FIELD DEMO</span><span>VIDEO</span></div>
+            <div class="project-figure formation-animation" role="group" aria-label="多无人车编队规划与协同避障图像和视频演示">
+              <div class="media-header"><span>FORMATION / FIELD DEMO</span><span>IMAGE + VIDEO</span></div>
+              <figure class="formation-overview">
+                <img src="assets/project-formation-field.png" alt="不同队形的多无人车实车编队与协同避障实验" loading="lazy" />
+                <figcaption><span>02A / FIELD TEST</span>队形保持、切换与协同避障实车结果</figcaption>
+              </figure>
               <div class="formation-video-grid">
                 <figure class="formation-video-card">
                   <video class="formation-video" src="assets/formation-planning.mp4" autoplay controls muted loop playsinline preload="auto"></video>
-                  <figcaption><span>01 / OBSTACLE AVOIDANCE</span>协同避障与队形切换</figcaption>
+                  <figcaption><span>02B / OBSTACLE AVOIDANCE</span>协同避障与队形切换</figcaption>
                 </figure>
                 <figure class="formation-video-card">
                   <video class="formation-video" src="assets/formation-avoidance.mp4" autoplay controls muted loop playsinline preload="auto"></video>
-                  <figcaption><span>02 / FORMATION TRACKING</span>编队保持与路径跟踪</figcaption>
+                  <figcaption><span>02C / FORMATION TRACKING</span>编队保持与路径跟踪</figcaption>
                 </figure>
               </div>
               <div class="animation-footer"><span>编队保持</span><i></i><span>协同避障</span></div>
@@ -140,9 +148,10 @@
               <ul class="project-tags"><li>Optical MoCap</li><li>GVHMR</li><li>Blender-GMR</li><li>BeyondMimic</li><li>Unitree G1</li><li>Retargeting</li></ul>
             </div>
 
-            <figure class="project-figure humanoid-placeholder">
-              <img src="assets/project-humanoid.svg" alt="人形机器人动作重定向到八台 Unitree G1 舞台部署的示意图" loading="lazy" />
-              <figcaption><span>03A / PLACEHOLDER</span>动作捕捉 → 重定向 → 仿真 → 集群实机部署</figcaption>
+            <figure class="project-figure humanoid-project-photo">
+              <div class="media-header"><span>MOTION RETARGETING / DEPLOYMENT</span><span>UNITREE G1</span></div>
+              <img src="assets/project-humanoid-deployment.png" alt="人体动作获取、Unitree G1 动作重定向验证与人形机器人集群实机部署" loading="lazy" />
+              <figcaption><span>03A / PIPELINE</span>动作获取 → 重定向 → 仿真验证 → 集群实机部署</figcaption>
             </figure>
           </article>
         </section>
